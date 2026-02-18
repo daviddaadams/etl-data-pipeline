@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific
+database/*.db
+logs/*.log
+data/processed/.checkpoints/
+
+# Keep sample data but ignore large generated files
+# data/raw/ - keep for demo
+
+# OS
+.DS_Store
+Thumbs.db
