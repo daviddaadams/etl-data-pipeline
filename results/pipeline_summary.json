@@ -1,0 +1,63 @@
+{
+  "pipeline_name": "ecommerce_etl",
+  "status": "SUCCESS",
+  "start_time": "2026-02-18T09:16:06.560608",
+  "end_time": "2026-02-18T09:16:06.665009",
+  "duration_seconds": 0.104401,
+  "tasks_total": 7,
+  "tasks_succeeded": 7,
+  "tasks_failed": 0,
+  "tasks_skipped": 0,
+  "total_rows_processed": 32972,
+  "task_details": [
+    {
+      "name": "extract",
+      "status": "success",
+      "duration_seconds": 0.005964,
+      "rows_processed": 0,
+      "error": null
+    },
+    {
+      "name": "validate",
+      "status": "success",
+      "duration_seconds": 0.001102,
+      "rows_processed": 0,
+      "error": null
+    },
+    {
+      "name": "transform",
+      "status": "success",
+      "duration_seconds": 0.014553,
+      "rows_processed": 11400,
+      "error": null
+    },
+    {
+      "name": "load_dimensions",
+      "status": "success",
+      "duration_seconds": 0.023323,
+      "rows_processed": 2861,
+      "error": null
+    },
+    {
+      "name": "load_facts",
+      "status": "success",
+      "duration_seconds": 0.051679,
+      "rows_processed": 10000,
+      "error": null
+    },
+    {
+      "name": "aggregate",
+      "status": "success",
+      "duration_seconds": 0.006894,
+      "rows_processed": 8710,
+      "error": null
+    },
+    {
+      "name": "log_metadata",
+      "status": "success",
+      "duration_seconds": 0.000394,
+      "rows_processed": 1,
+      "error": null
+    }
+  ]
+}

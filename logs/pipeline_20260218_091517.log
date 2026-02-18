@@ -1,0 +1,117 @@
+2026-02-18 09:15:17,908 | INFO     | ecommerce_etl | ============================================================
+2026-02-18 09:15:17,908 | INFO     | ecommerce_etl | Starting Pipeline: ecommerce_etl
+2026-02-18 09:15:17,908 | INFO     | ecommerce_etl | ============================================================
+2026-02-18 09:15:17,908 | INFO     | ecommerce_etl | Execution order: extract → validate → transform → load_dimensions → load_facts → aggregate → log_metadata
+2026-02-18 09:15:17,908 | INFO     | ecommerce_etl | 
+────────────────────────────────────────
+2026-02-18 09:15:17,908 | INFO     | ecommerce_etl | Task: extract
+2026-02-18 09:15:17,908 | INFO     | ecommerce_etl | ────────────────────────────────────────
+2026-02-18 09:15:17,908 | INFO     | extract | Starting task (attempt 1/3)
+2026-02-18 09:15:17,908 | INFO     | src.extractors | Processing source: orders
+2026-02-18 09:15:17,908 | INFO     | src.extractors | Extracting data from data/raw/orders.csv
+2026-02-18 09:15:17,912 | INFO     | src.extractors | Extracted 10050 rows from orders.csv
+2026-02-18 09:15:17,912 | INFO     | src.extractors | Processing source: customers
+2026-02-18 09:15:17,912 | INFO     | src.extractors | Extracting data from data/raw/customers.csv
+2026-02-18 09:15:17,913 | INFO     | src.extractors | Extracted 1000 rows from customers.csv
+2026-02-18 09:15:17,913 | INFO     | src.extractors | Processing source: products
+2026-02-18 09:15:17,913 | INFO     | src.extractors | Extracting data from data/raw/products.csv
+2026-02-18 09:15:17,914 | INFO     | src.extractors | Extracted 200 rows from products.csv
+2026-02-18 09:15:17,914 | INFO     | src.extractors | Processing source: inventory
+2026-02-18 09:15:17,914 | INFO     | src.extractors | Extracting data from data/raw/inventory.csv
+2026-02-18 09:15:17,914 | INFO     | src.extractors | Extracted 200 rows from inventory.csv
+2026-02-18 09:15:17,914 | INFO     | extract | Task completed in 0.01s (0 rows)
+2026-02-18 09:15:17,914 | INFO     | ecommerce_etl | 
+────────────────────────────────────────
+2026-02-18 09:15:17,914 | INFO     | ecommerce_etl | Task: validate
+2026-02-18 09:15:17,914 | INFO     | ecommerce_etl | ────────────────────────────────────────
+2026-02-18 09:15:17,914 | INFO     | validate | Starting task (attempt 1/3)
+2026-02-18 09:15:17,914 | INFO     | src.validators | ✓ required_columns: All required columns present
+2026-02-18 09:15:17,914 | INFO     | src.validators | ✗ unique_check_order_id: Columns ['order_id'] have 1.00% duplicates (threshold: 0.0%)
+2026-02-18 09:15:17,914 | INFO     | src.validators | ✓ null_check_order_id: Column 'order_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:17,915 | INFO     | src.validators | ✓ null_check_customer_id: Column 'customer_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:17,915 | INFO     | src.validators | ✓ range_check_quantity: Column 'quantity' has 0 values outside range [1, 10000]
+2026-02-18 09:15:17,915 | INFO     | src.validators | ✓ range_check_unit_price: Column 'unit_price' has 0 values outside range [0.01, None]
+2026-02-18 09:15:17,915 | INFO     | src.validators | ✓ required_columns: All required columns present
+2026-02-18 09:15:17,915 | INFO     | src.validators | ✓ unique_check_customer_id: Columns ['customer_id'] have 0.00% duplicates (threshold: 0.0%)
+2026-02-18 09:15:17,915 | INFO     | src.validators | ✗ unique_check_email: Columns ['email'] have 1.60% duplicates (threshold: 0.0%)
+2026-02-18 09:15:17,915 | INFO     | src.validators | ✓ null_check_customer_id: Column 'customer_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:17,915 | INFO     | src.validators | ✗ regex_check_email: Column 'email' has 16 values not matching email format
+2026-02-18 09:15:17,916 | INFO     | src.validators | ✓ required_columns: All required columns present
+2026-02-18 09:15:17,916 | INFO     | src.validators | ✓ unique_check_product_id: Columns ['product_id'] have 0.00% duplicates (threshold: 0.0%)
+2026-02-18 09:15:17,916 | INFO     | src.validators | ✓ null_check_product_id: Column 'product_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:17,916 | INFO     | src.validators | ✓ range_check_price: Column 'price' has 0 values outside range [0.01, None]
+2026-02-18 09:15:17,916 | ERROR    | validate | Task failed (attempt 1): Data validation failed with 3 errors
+2026-02-18 09:15:17,916 | INFO     | validate | Retrying in 5 seconds...
+2026-02-18 09:15:23,066 | INFO     | validate | Starting task (attempt 2/3)
+2026-02-18 09:15:23,067 | INFO     | src.validators | ✓ required_columns: All required columns present
+2026-02-18 09:15:23,068 | INFO     | src.validators | ✗ unique_check_order_id: Columns ['order_id'] have 1.00% duplicates (threshold: 0.0%)
+2026-02-18 09:15:23,068 | INFO     | src.validators | ✓ null_check_order_id: Column 'order_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:23,068 | INFO     | src.validators | ✓ null_check_customer_id: Column 'customer_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:23,069 | INFO     | src.validators | ✓ range_check_quantity: Column 'quantity' has 0 values outside range [1, 10000]
+2026-02-18 09:15:23,069 | INFO     | src.validators | ✓ range_check_unit_price: Column 'unit_price' has 0 values outside range [0.01, None]
+2026-02-18 09:15:23,069 | INFO     | src.validators | ✓ required_columns: All required columns present
+2026-02-18 09:15:23,070 | INFO     | src.validators | ✓ unique_check_customer_id: Columns ['customer_id'] have 0.00% duplicates (threshold: 0.0%)
+2026-02-18 09:15:23,070 | INFO     | src.validators | ✗ unique_check_email: Columns ['email'] have 1.60% duplicates (threshold: 0.0%)
+2026-02-18 09:15:23,070 | INFO     | src.validators | ✓ null_check_customer_id: Column 'customer_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:23,072 | INFO     | src.validators | ✗ regex_check_email: Column 'email' has 16 values not matching email format
+2026-02-18 09:15:23,072 | INFO     | src.validators | ✓ required_columns: All required columns present
+2026-02-18 09:15:23,072 | INFO     | src.validators | ✓ unique_check_product_id: Columns ['product_id'] have 0.00% duplicates (threshold: 0.0%)
+2026-02-18 09:15:23,073 | INFO     | src.validators | ✓ null_check_product_id: Column 'product_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:23,073 | INFO     | src.validators | ✓ range_check_price: Column 'price' has 0 values outside range [0.01, None]
+2026-02-18 09:15:23,073 | ERROR    | validate | Task failed (attempt 2): Data validation failed with 3 errors
+2026-02-18 09:15:23,074 | INFO     | validate | Retrying in 5 seconds...
+2026-02-18 09:15:28,162 | INFO     | validate | Starting task (attempt 3/3)
+2026-02-18 09:15:28,163 | INFO     | src.validators | ✓ required_columns: All required columns present
+2026-02-18 09:15:28,164 | INFO     | src.validators | ✗ unique_check_order_id: Columns ['order_id'] have 1.00% duplicates (threshold: 0.0%)
+2026-02-18 09:15:28,164 | INFO     | src.validators | ✓ null_check_order_id: Column 'order_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:28,164 | INFO     | src.validators | ✓ null_check_customer_id: Column 'customer_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:28,165 | INFO     | src.validators | ✓ range_check_quantity: Column 'quantity' has 0 values outside range [1, 10000]
+2026-02-18 09:15:28,165 | INFO     | src.validators | ✓ range_check_unit_price: Column 'unit_price' has 0 values outside range [0.01, None]
+2026-02-18 09:15:28,166 | INFO     | src.validators | ✓ required_columns: All required columns present
+2026-02-18 09:15:28,166 | INFO     | src.validators | ✓ unique_check_customer_id: Columns ['customer_id'] have 0.00% duplicates (threshold: 0.0%)
+2026-02-18 09:15:28,167 | INFO     | src.validators | ✗ unique_check_email: Columns ['email'] have 1.60% duplicates (threshold: 0.0%)
+2026-02-18 09:15:28,167 | INFO     | src.validators | ✓ null_check_customer_id: Column 'customer_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:28,168 | INFO     | src.validators | ✗ regex_check_email: Column 'email' has 16 values not matching email format
+2026-02-18 09:15:28,168 | INFO     | src.validators | ✓ required_columns: All required columns present
+2026-02-18 09:15:28,169 | INFO     | src.validators | ✓ unique_check_product_id: Columns ['product_id'] have 0.00% duplicates (threshold: 0.0%)
+2026-02-18 09:15:28,169 | INFO     | src.validators | ✓ null_check_product_id: Column 'product_id' has 0.00% null values (threshold: 0.0%)
+2026-02-18 09:15:28,169 | INFO     | src.validators | ✓ range_check_price: Column 'price' has 0 values outside range [0.01, None]
+2026-02-18 09:15:28,169 | ERROR    | validate | Task failed (attempt 3): Data validation failed with 3 errors
+2026-02-18 09:15:28,170 | ERROR    | ecommerce_etl | Task validate failed: Data validation failed with 3 errors
+2026-02-18 09:15:28,170 | WARNING  | ecommerce_etl | Skipping transform: dependencies failed: ['validate']
+2026-02-18 09:15:28,170 | INFO     | ecommerce_etl | 
+────────────────────────────────────────
+2026-02-18 09:15:28,170 | INFO     | ecommerce_etl | Task: load_dimensions
+2026-02-18 09:15:28,170 | INFO     | ecommerce_etl | ────────────────────────────────────────
+2026-02-18 09:15:28,170 | INFO     | load_dimensions | Starting task (attempt 1/3)
+2026-02-18 09:15:28,170 | ERROR    | load_dimensions | Task failed (attempt 1): 'transformed_data'
+2026-02-18 09:15:28,170 | INFO     | load_dimensions | Retrying in 5 seconds...
+2026-02-18 09:15:33,319 | INFO     | load_dimensions | Starting task (attempt 2/3)
+2026-02-18 09:15:33,319 | ERROR    | load_dimensions | Task failed (attempt 2): 'transformed_data'
+2026-02-18 09:15:33,320 | INFO     | load_dimensions | Retrying in 5 seconds...
+2026-02-18 09:15:38,462 | INFO     | load_dimensions | Starting task (attempt 3/3)
+2026-02-18 09:15:38,462 | ERROR    | load_dimensions | Task failed (attempt 3): 'transformed_data'
+2026-02-18 09:15:38,463 | ERROR    | ecommerce_etl | Task load_dimensions failed: 'transformed_data'
+2026-02-18 09:15:38,463 | WARNING  | ecommerce_etl | Skipping load_facts: dependencies failed: ['load_dimensions']
+2026-02-18 09:15:38,463 | INFO     | ecommerce_etl | 
+────────────────────────────────────────
+2026-02-18 09:15:38,463 | INFO     | ecommerce_etl | Task: aggregate
+2026-02-18 09:15:38,463 | INFO     | ecommerce_etl | ────────────────────────────────────────
+2026-02-18 09:15:38,463 | INFO     | aggregate | Starting task (attempt 1/3)
+2026-02-18 09:15:38,463 | ERROR    | aggregate | Task failed (attempt 1): 'db_loader'
+2026-02-18 09:15:38,464 | INFO     | aggregate | Retrying in 5 seconds...
+2026-02-18 09:15:43,520 | INFO     | aggregate | Starting task (attempt 2/3)
+2026-02-18 09:15:43,520 | ERROR    | aggregate | Task failed (attempt 2): 'db_loader'
+2026-02-18 09:15:43,521 | INFO     | aggregate | Retrying in 5 seconds...
+2026-02-18 09:15:48,668 | INFO     | aggregate | Starting task (attempt 3/3)
+2026-02-18 09:15:48,668 | ERROR    | aggregate | Task failed (attempt 3): 'db_loader'
+2026-02-18 09:15:48,669 | ERROR    | ecommerce_etl | Task aggregate failed: 'db_loader'
+2026-02-18 09:15:48,669 | WARNING  | ecommerce_etl | Skipping log_metadata: dependencies failed: ['aggregate']
+2026-02-18 09:15:48,669 | INFO     | ecommerce_etl | 
+============================================================
+2026-02-18 09:15:48,670 | INFO     | ecommerce_etl | Pipeline Complete: FAILED
+2026-02-18 09:15:48,670 | INFO     | ecommerce_etl | Duration: 30.76s
+2026-02-18 09:15:48,670 | INFO     | ecommerce_etl | Tasks: 1/7 succeeded
+2026-02-18 09:15:48,670 | INFO     | ecommerce_etl | Total rows processed: 0
+2026-02-18 09:15:48,670 | INFO     | ecommerce_etl | ============================================================
+2026-02-18 09:15:48,671 | INFO     | __main__ | Summary saved to results/pipeline_summary.json

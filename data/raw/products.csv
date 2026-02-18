@@ -1,0 +1,201 @@
+product_id,name,category,price,cost,sku
+1,Laptop Lite,Electronics,671.74,321.09,SKU-ELE-0001
+2,Smartphone Plus,Electronics,571.9,278.2,SKU-ELE-0002
+3,Tablet,Electronics,246.42,119.59,SKU-ELE-0003
+4,Headphones Pro,Electronics,193.22,86.61,SKU-ELE-0004
+5,Smart Watch Max,Electronics,214.1,148.15,SKU-ELE-0005
+6,Camera Mini,Electronics,1100.72,660.33,SKU-ELE-0006
+7,Speaker Pro,Electronics,89.66,39.01,SKU-ELE-0007
+8,Monitor Lite,Electronics,502.17,267.29,SKU-ELE-0008
+9,Keyboard Lite,Electronics,53.21,30.26,SKU-ELE-0009
+10,Desk,Furniture,366.22,253.94,SKU-FUR-0010
+11,Chair Pro,Furniture,180.52,101.45,SKU-FUR-0011
+12,Bookshelf Pro,Furniture,197.4,86.15,SKU-FUR-0012
+13,Couch,Furniture,987.76,543.1,SKU-FUR-0013
+14,Table Pro,Furniture,763.45,517.88,SKU-FUR-0014
+15,Bed Frame Pro,Furniture,205.58,127.78,SKU-FUR-0015
+16,Cabinet Max,Furniture,299.08,182.93,SKU-FUR-0016
+17,Lamp Plus,Furniture,136.48,94.29,SKU-FUR-0017
+18,T-Shirt Max,Clothing,36.68,23.47,SKU-CLO-0018
+19,Jeans Mini,Clothing,93.48,49.79,SKU-CLO-0019
+20,Jacket Mini,Clothing,78.08,42.45,SKU-CLO-0020
+21,Shoes,Clothing,62.31,35.22,SKU-CLO-0021
+22,Dress Lite,Clothing,34.22,20.03,SKU-CLO-0022
+23,Sweater Pro,Clothing,58.45,25.0,SKU-CLO-0023
+24,Shorts,Clothing,42.37,19.43,SKU-CLO-0024
+25,Hat Max,Clothing,18.89,12.86,SKU-CLO-0025
+26,Blender Lite,Home & Kitchen,53.49,22.74,SKU-HOM-0026
+27,Coffee Maker Plus,Home & Kitchen,148.33,101.95,SKU-HOM-0027
+28,Toaster Max,Home & Kitchen,43.67,23.89,SKU-HOM-0028
+29,Vacuum Max,Home & Kitchen,342.03,233.61,SKU-HOM-0029
+30,Cookware Set Mini,Home & Kitchen,140.27,62.33,SKU-HOM-0030
+31,Knife Set Plus,Home & Kitchen,74.36,38.06,SKU-HOM-0031
+32,Dinnerware Lite,Home & Kitchen,95.19,46.87,SKU-HOM-0032
+33,Yoga Mat Plus,Sports,71.83,30.62,SKU-SPO-0033
+34,Dumbbells Mini,Sports,179.8,111.92,SKU-SPO-0034
+35,Treadmill Plus,Sports,1705.53,829.89,SKU-SPO-0035
+36,Basketball Mini,Sports,48.96,25.81,SKU-SPO-0036
+37,Tennis Racket Plus,Sports,53.73,30.96,SKU-SPO-0037
+38,Bicycle,Sports,386.73,189.87,SKU-SPO-0038
+39,Golf Clubs Max,Sports,989.31,415.35,SKU-SPO-0039
+40,Laptop Max,Electronics,1256.11,535.77,SKU-ELE-0040
+41,Smartphone Plus,Electronics,838.81,404.31,SKU-ELE-0041
+42,Tablet Pro,Electronics,511.28,313.45,SKU-ELE-0042
+43,Headphones Pro,Electronics,75.79,49.24,SKU-ELE-0043
+44,Smart Watch Lite,Electronics,321.55,132.69,SKU-ELE-0044
+45,Camera Lite,Electronics,1284.96,631.14,SKU-ELE-0045
+46,Speaker Max,Electronics,303.75,141.96,SKU-ELE-0046
+47,Monitor,Electronics,207.82,101.84,SKU-ELE-0047
+48,Keyboard Mini,Electronics,170.16,92.19,SKU-ELE-0048
+49,Desk Mini,Furniture,366.37,178.17,SKU-FUR-0049
+50,Chair Pro,Furniture,222.16,134.71,SKU-FUR-0050
+51,Bookshelf Pro,Furniture,86.26,54.29,SKU-FUR-0051
+52,Couch Plus,Furniture,1990.37,835.99,SKU-FUR-0052
+53,Table Mini,Furniture,353.23,192.21,SKU-FUR-0053
+54,Bed Frame Plus,Furniture,1328.85,781.89,SKU-FUR-0054
+55,Cabinet Plus,Furniture,588.42,379.82,SKU-FUR-0055
+56,Lamp Lite,Furniture,86.63,49.6,SKU-FUR-0056
+57,T-Shirt Lite,Clothing,16.51,6.89,SKU-CLO-0057
+58,Jeans Lite,Clothing,62.27,37.86,SKU-CLO-0058
+59,Jacket Lite,Clothing,90.83,43.76,SKU-CLO-0059
+60,Shoes Plus,Clothing,141.8,97.35,SKU-CLO-0060
+61,Dress,Clothing,79.28,44.31,SKU-CLO-0061
+62,Sweater,Clothing,63.54,40.03,SKU-CLO-0062
+63,Shorts Pro,Clothing,49.41,28.64,SKU-CLO-0063
+64,Hat Pro,Clothing,31.75,21.01,SKU-CLO-0064
+65,Blender Mini,Home & Kitchen,125.99,60.66,SKU-HOM-0065
+66,Coffee Maker Mini,Home & Kitchen,150.14,64.37,SKU-HOM-0066
+67,Toaster Max,Home & Kitchen,41.1,18.21,SKU-HOM-0067
+68,Vacuum Pro,Home & Kitchen,307.27,157.29,SKU-HOM-0068
+69,Cookware Set Plus,Home & Kitchen,153.0,103.47,SKU-HOM-0069
+70,Knife Set Pro,Home & Kitchen,42.29,18.88,SKU-HOM-0070
+71,Dinnerware Pro,Home & Kitchen,173.05,110.5,SKU-HOM-0071
+72,Yoga Mat Max,Sports,54.87,35.63,SKU-SPO-0072
+73,Dumbbells Max,Sports,172.29,105.75,SKU-SPO-0073
+74,Treadmill Mini,Sports,1634.46,709.67,SKU-SPO-0074
+75,Basketball Plus,Sports,47.06,20.47,SKU-SPO-0075
+76,Tennis Racket Pro,Sports,186.98,101.69,SKU-SPO-0076
+77,Bicycle Lite,Sports,1098.37,485.15,SKU-SPO-0077
+78,Golf Clubs Plus,Sports,911.78,528.19,SKU-SPO-0078
+79,Laptop Lite,Electronics,672.21,330.33,SKU-ELE-0079
+80,Smartphone Mini,Electronics,1014.57,473.51,SKU-ELE-0080
+81,Tablet Mini,Electronics,242.53,113.5,SKU-ELE-0081
+82,Headphones Pro,Electronics,78.76,54.69,SKU-ELE-0082
+83,Smart Watch Plus,Electronics,376.33,239.05,SKU-ELE-0083
+84,Camera,Electronics,224.45,122.39,SKU-ELE-0084
+85,Speaker Plus,Electronics,45.73,19.77,SKU-ELE-0085
+86,Monitor Mini,Electronics,459.44,191.94,SKU-ELE-0086
+87,Keyboard,Electronics,183.54,75.8,SKU-ELE-0087
+88,Desk Lite,Furniture,367.03,229.89,SKU-FUR-0088
+89,Chair,Furniture,372.03,171.74,SKU-FUR-0089
+90,Bookshelf Pro,Furniture,120.65,60.98,SKU-FUR-0090
+91,Couch,Furniture,547.45,341.53,SKU-FUR-0091
+92,Table Lite,Furniture,764.15,385.4,SKU-FUR-0092
+93,Bed Frame Pro,Furniture,1311.68,831.92,SKU-FUR-0093
+94,Cabinet Max,Furniture,258.82,147.8,SKU-FUR-0094
+95,Lamp,Furniture,126.55,79.6,SKU-FUR-0095
+96,T-Shirt Max,Clothing,18.68,8.55,SKU-CLO-0096
+97,Jeans Lite,Clothing,42.02,26.31,SKU-CLO-0097
+98,Jacket,Clothing,293.39,126.04,SKU-CLO-0098
+99,Shoes Pro,Clothing,187.28,122.74,SKU-CLO-0099
+100,Dress Plus,Clothing,92.3,53.24,SKU-CLO-0100
+101,Sweater Plus,Clothing,75.51,32.64,SKU-CLO-0101
+102,Shorts Lite,Clothing,59.16,31.19,SKU-CLO-0102
+103,Hat Max,Clothing,19.1,8.29,SKU-CLO-0103
+104,Blender Lite,Home & Kitchen,44.83,19.42,SKU-HOM-0104
+105,Coffee Maker Pro,Home & Kitchen,119.33,60.66,SKU-HOM-0105
+106,Toaster Lite,Home & Kitchen,53.43,22.02,SKU-HOM-0106
+107,Vacuum Lite,Home & Kitchen,297.49,153.34,SKU-HOM-0107
+108,Cookware Set Plus,Home & Kitchen,200.1,98.77,SKU-HOM-0108
+109,Knife Set Plus,Home & Kitchen,57.1,29.82,SKU-HOM-0109
+110,Dinnerware Plus,Home & Kitchen,70.21,29.55,SKU-HOM-0110
+111,Yoga Mat Plus,Sports,76.04,38.8,SKU-SPO-0111
+112,Dumbbells,Sports,199.77,109.37,SKU-SPO-0112
+113,Treadmill,Sports,1094.55,609.44,SKU-SPO-0113
+114,Basketball Mini,Sports,17.98,7.97,SKU-SPO-0114
+115,Tennis Racket Plus,Sports,148.16,102.72,SKU-SPO-0115
+116,Bicycle Mini,Sports,1402.88,972.7,SKU-SPO-0116
+117,Golf Clubs,Sports,490.97,225.71,SKU-SPO-0117
+118,Laptop Pro,Electronics,1094.96,763.4,SKU-ELE-0118
+119,Smartphone,Electronics,432.87,228.3,SKU-ELE-0119
+120,Tablet Plus,Electronics,331.04,203.27,SKU-ELE-0120
+121,Headphones Max,Electronics,186.22,116.74,SKU-ELE-0121
+122,Smart Watch Mini,Electronics,477.29,241.9,SKU-ELE-0122
+123,Camera Mini,Electronics,984.12,513.05,SKU-ELE-0123
+124,Speaker Plus,Electronics,219.22,97.38,SKU-ELE-0124
+125,Monitor Plus,Electronics,175.63,83.46,SKU-ELE-0125
+126,Keyboard Plus,Electronics,61.55,42.02,SKU-ELE-0126
+127,Desk,Furniture,139.84,58.15,SKU-FUR-0127
+128,Chair,Furniture,224.35,91.54,SKU-FUR-0128
+129,Bookshelf Pro,Furniture,164.18,99.13,SKU-FUR-0129
+130,Couch Pro,Furniture,814.68,478.19,SKU-FUR-0130
+131,Table,Furniture,562.76,312.89,SKU-FUR-0131
+132,Bed Frame Plus,Furniture,1230.55,566.77,SKU-FUR-0132
+133,Cabinet Mini,Furniture,374.05,206.27,SKU-FUR-0133
+134,Lamp Max,Furniture,64.67,42.55,SKU-FUR-0134
+135,T-Shirt Max,Clothing,10.71,6.74,SKU-CLO-0135
+136,Jeans Plus,Clothing,91.61,39.92,SKU-CLO-0136
+137,Jacket Plus,Clothing,128.64,65.98,SKU-CLO-0137
+138,Shoes Plus,Clothing,45.76,20.73,SKU-CLO-0138
+139,Dress Mini,Clothing,176.26,86.53,SKU-CLO-0139
+140,Sweater Mini,Clothing,37.31,19.74,SKU-CLO-0140
+141,Shorts Lite,Clothing,47.21,25.79,SKU-CLO-0141
+142,Hat,Clothing,32.75,17.92,SKU-CLO-0142
+143,Blender Max,Home & Kitchen,112.24,64.16,SKU-HOM-0143
+144,Coffee Maker Plus,Home & Kitchen,129.96,58.08,SKU-HOM-0144
+145,Toaster,Home & Kitchen,43.48,23.84,SKU-HOM-0145
+146,Vacuum Plus,Home & Kitchen,346.78,175.41,SKU-HOM-0146
+147,Cookware Set Lite,Home & Kitchen,130.12,53.15,SKU-HOM-0147
+148,Knife Set,Home & Kitchen,45.38,23.14,SKU-HOM-0148
+149,Dinnerware Mini,Home & Kitchen,133.43,84.0,SKU-HOM-0149
+150,Yoga Mat Mini,Sports,37.18,15.96,SKU-SPO-0150
+151,Dumbbells Lite,Sports,198.55,103.96,SKU-SPO-0151
+152,Treadmill,Sports,1491.86,707.57,SKU-SPO-0152
+153,Basketball Mini,Sports,25.92,11.03,SKU-SPO-0153
+154,Tennis Racket Mini,Sports,41.14,20.22,SKU-SPO-0154
+155,Bicycle Lite,Sports,420.71,236.24,SKU-SPO-0155
+156,Golf Clubs,Sports,568.73,374.8,SKU-SPO-0156
+157,Laptop Max,Electronics,1014.76,534.12,SKU-ELE-0157
+158,Smartphone,Electronics,895.96,516.43,SKU-ELE-0158
+159,Tablet Lite,Electronics,395.53,204.52,SKU-ELE-0159
+160,Headphones Max,Electronics,47.36,25.88,SKU-ELE-0160
+161,Smart Watch Mini,Electronics,370.04,185.31,SKU-ELE-0161
+162,Camera Max,Electronics,1254.89,753.21,SKU-ELE-0162
+163,Speaker Pro,Electronics,257.49,131.06,SKU-ELE-0163
+164,Monitor Plus,Electronics,241.23,142.48,SKU-ELE-0164
+165,Keyboard,Electronics,171.27,96.04,SKU-ELE-0165
+166,Desk Lite,Furniture,206.06,100.8,SKU-FUR-0166
+167,Chair Max,Furniture,190.71,89.21,SKU-FUR-0167
+168,Bookshelf Mini,Furniture,290.75,178.9,SKU-FUR-0168
+169,Couch Max,Furniture,461.05,231.01,SKU-FUR-0169
+170,Table,Furniture,496.5,277.7,SKU-FUR-0170
+171,Bed Frame Plus,Furniture,472.66,301.89,SKU-FUR-0171
+172,Cabinet Mini,Furniture,520.68,287.1,SKU-FUR-0172
+173,Lamp Lite,Furniture,76.28,42.87,SKU-FUR-0173
+174,T-Shirt Pro,Clothing,26.57,12.63,SKU-CLO-0174
+175,Jeans Max,Clothing,61.73,38.83,SKU-CLO-0175
+176,Jacket Pro,Clothing,270.22,158.98,SKU-CLO-0176
+177,Shoes Max,Clothing,178.03,102.02,SKU-CLO-0177
+178,Dress Pro,Clothing,142.34,92.12,SKU-CLO-0178
+179,Sweater Plus,Clothing,45.1,26.67,SKU-CLO-0179
+180,Shorts Max,Clothing,53.37,35.87,SKU-CLO-0180
+181,Hat Max,Clothing,39.06,16.33,SKU-CLO-0181
+182,Blender Pro,Home & Kitchen,73.71,32.75,SKU-HOM-0182
+183,Coffee Maker Pro,Home & Kitchen,159.43,100.39,SKU-HOM-0183
+184,Toaster Plus,Home & Kitchen,44.62,29.36,SKU-HOM-0184
+185,Vacuum,Home & Kitchen,353.57,231.16,SKU-HOM-0185
+186,Cookware Set Lite,Home & Kitchen,255.93,151.97,SKU-HOM-0186
+187,Knife Set Lite,Home & Kitchen,112.42,52.93,SKU-HOM-0187
+188,Dinnerware Pro,Home & Kitchen,58.17,26.62,SKU-HOM-0188
+189,Yoga Mat Pro,Sports,66.81,32.95,SKU-SPO-0189
+190,Dumbbells Plus,Sports,120.77,64.11,SKU-SPO-0190
+191,Treadmill Mini,Sports,1858.48,856.01,SKU-SPO-0191
+192,Basketball Lite,Sports,19.78,9.45,SKU-SPO-0192
+193,Tennis Racket Lite,Sports,141.97,64.28,SKU-SPO-0193
+194,Bicycle,Sports,1452.92,792.93,SKU-SPO-0194
+195,Golf Clubs,Sports,244.26,163.4,SKU-SPO-0195
+196,Laptop Lite,Electronics,1101.6,727.22,SKU-ELE-0196
+197,Smartphone Plus,Electronics,1096.77,659.71,SKU-ELE-0197
+198,Tablet,Electronics,407.98,265.98,SKU-ELE-0198
+199,Headphones Pro,Electronics,86.09,49.18,SKU-ELE-0199
+200,Smart Watch Max,Electronics,473.17,263.36,SKU-ELE-0200

@@ -1,0 +1,28 @@
+# ETL Data Pipeline Requirements
+# ===============================
+
+# Core Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Database
+# (SQLite is built into Python - no extra dependency needed)
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Data Visualization (for metrics)
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Logging & Configuration
+python-dotenv>=1.0.0
+
+# Optional: Data Generation
+# faker>=18.0.0  # Uncomment if you want more realistic fake data
+
+# Optional: Production Deployment
+# apache-airflow>=2.6.0  # For real DAG orchestration
+# sqlalchemy>=2.0.0  # For production databases
+# psycopg2-binary>=2.9.0  # For PostgreSQL
